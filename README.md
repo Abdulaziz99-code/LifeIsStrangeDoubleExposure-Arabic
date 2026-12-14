@@ -16,6 +16,7 @@
 1. حمل التعريب 
 2. فك الضغط عن الملف .
 3. انسخ ملف التعريب إلى مسار اللعبة:
+
 C:\Program Files (x86)\Steam\steamapps\common\LifeIsStrangeDoubleExposure\Chronos\Content\Paks
 
 
